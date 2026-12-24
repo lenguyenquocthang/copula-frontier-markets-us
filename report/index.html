@@ -165,7 +165,7 @@ figure svg circle{transition:r .15s}
 .js .rv.in{transform:none!important}
 .kv b span{font:inherit!important;display:inline!important;color:inherit!important;margin:0!important}
 aside.note .kv b{display:inline;font:600 26px/1 var(--serif);letter-spacing:-.01em;color:var(--ink);text-transform:none;margin:0}
-aside.note{position:sticky;top:72px}
+aside.note{position:static}html,body{overflow-x:clip}
 .kv{display:grid;gap:14px;margin-top:4px}
 .kv div{border-top:1px solid var(--line);padding-top:10px}
 .kv b{display:inline;font:600 26px/1 var(--serif);letter-spacing:-.01em;color:var(--ink);text-transform:none;margin:0}
@@ -288,4 +288,5 @@ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIn
 els.forEach(function(e){io.observe(e)});
 [].slice.call(document.querySelectorAll("figure,.heat")).forEach(function(e){io.observe(e)});
 })();
-</script></body></html>
+</script><script id="homelink">(function(){var b=document.querySelector('header .brand,.bar .brand');if(!b)return;function go(e){if(e.type==='keydown'&&e.key!=='Enter')return;e.preventDefault();location.href='../index.html'}
+b.style.cursor='pointer';b.setAttribute('title','Trang tổng quan · Overview');if(b.tagName==='A')b.setAttribute('href','../index.html');else{b.setAttribute('role','link');b.tabIndex=0;b.addEventListener('keydown',go)}b.addEventListener('click',go)})()</script></body></html>
