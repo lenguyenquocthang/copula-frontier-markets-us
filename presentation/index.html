@@ -219,6 +219,9 @@ body[data-ch="1"] .tile:not([data-t=A]) .th b{border-radius:2px}body[data-ch="2"
 @media(max-width:900px){.tile[data-t=C] .tbl.wrap td,.tile[data-t=C] .tbl.wrap th{font-size:10px;padding:5px 2px}}
 @media(min-width:901px){#refs ol{max-width:none;columns:2;column-gap:56px}#refs li{break-inside:avoid}}
 @media(max-width:900px){.cover{min-height:47vh;padding:22px 22px 40px;justify-content:flex-start}.mot{opacity:.22;top:55%}.cn{font-size:64px}.cover h2{margin:4px 0 8px}.tkr{bottom:12px}}
+</style><style id="guard">html body #top{background:var(--bg);backdrop-filter:none}@media(min-width:901px){html body .step .card{opacity:0}html body .step.on .card{opacity:1}}
+@media(min-width:901px){html body .cover h2{max-width:40vw;font-size:clamp(34px,4.6vw,68px)}html body .cover p{max-width:38vw}html body .mot{width:min(42vw,620px)}}
+@media(max-width:900px){html body .cover h2{transform:none}html body .cover .cn{line-height:1}html body .cover p{margin-top:6px}html body .stage:before{content:"";position:absolute;left:0;right:0;bottom:100%;height:40px;background:var(--bg)}}
 </style></head><body data-ch="0">
 <header id="top"><a class="brand" href="#c0"><i></i><span><span class="l-vi">Copula · Cận biên</span><span class="l-en">Copula · Frontier</span></span></a><nav id="nav"></nav><div class="tg"><button id="lg" title="VI/EN">EN</button><button id="th" title="Sáng/Tối · Light/Dark">☾</button></div><div id="prog"></div></header>
 <div id="stage"></div><main id="col"></main><section id="refs"></section>
@@ -657,7 +660,7 @@ AV.race=host=>{
     const t9=id=>D.T[id][idx+1],ez=Math.min(1,dt*3.2);ids.forEach(id=>{vL[id]+=(t9(id).l-vL[id])*ez;a0[id]+=(t9(id).lc[0]-a0[id])*ez;b0[id]+=(t9(id).lc[1]-b0[id])*ez});
     const order=ids.slice().sort((x,y)=>t9(y).l-t9(x).l||ids.indexOf(x)-ids.indexOf(y));order.forEach((id,i)=>{ypos[id]+=(i-ypos[id])*Math.min(1,dt*9)});
     bgFill(g,W,H);
-    g.save();g.globalAlpha=.035;g.fillStyle=AC.hi;g.font=FS(800,Math.min(W*.13,86));g.textAlign='right';g.fillText(PN[idx],W-16,H*.52);g.restore();
+    g.save();g.globalAlpha=.035;g.fillStyle=AC.hi;g.font=FS(800,Math.min(W*.13,86));g.textAlign='right';g.restore();
     const rh=(bot-top)/5,X=v=>pl+(v/max)*(W-pl-pr);
     g.strokeStyle='rgba('+AC.w+',.12)';[0,.05,.1,.15,.2].forEach(v=>{g.beginPath();g.moveTo(X(v),top-8);g.lineTo(X(v),bot);g.stroke();g.fillStyle=AC.mut;g.font=FS(400,10.5);g.textAlign='center';g.fillText(fn(v,2),X(v),bot+14)});
     ids.forEach(id=>{const y=top+ypos[id]*rh+rh/2,mk=mkOf(id),hot=vL[id]>=.05,w=Math.max(2,X(vL[id])-X(0)),bh=Math.min(26,rh*.42);
@@ -999,4 +1002,12 @@ addEventListener('scroll',onScroll,{passive:true});
 geom();readPal();build();onScroll();
 window.__SL={STEPS,ST,TILES,go:i=>{const e=$$('.step',col)[i];scrollTo(0,e.getBoundingClientRect().top+scrollY-54)},get cur(){return cur},apply};
 })();
-</script></body></html>
+</script><script id="fitmath">(function(){
+function fit(){document.querySelectorAll('.katex-display').forEach(function(d){var p=d.parentElement,k=d.querySelector('.katex-html');if(!k||!d.offsetParent)return;d.style.fontSize='';
+ var f=parseFloat(getComputedStyle(d).fontSize),n=0;function over(){return Math.max(d.scrollWidth-d.clientWidth,p&&getComputedStyle(p).overflowX!=='visible'?p.scrollWidth-p.clientWidth:0,k.scrollWidth-d.clientWidth)>1}
+ while(over()&&n++<16&&f>8){f*=.95;d.style.fontSize=f+'px'}})}
+var t;function go(){clearTimeout(t);t=setTimeout(fit,120)}
+addEventListener('load',go);addEventListener('resize',go);document.fonts&&document.fonts.ready.then(go);
+new MutationObserver(go).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+document.addEventListener('click',go);go()})();</script><script id="homelink">(function(){var b=document.querySelector('header .brand,.bar .brand');if(!b)return;function go(e){if(e.type==='keydown'&&e.key!=='Enter')return;e.preventDefault();location.href='../index.html'}
+b.style.cursor='pointer';b.setAttribute('title','Trang tổng quan · Overview');if(b.tagName==='A')b.setAttribute('href','../index.html');else{b.setAttribute('role','link');b.tabIndex=0;b.addEventListener('keydown',go)}b.addEventListener('click',go)})()</script></body></html>
