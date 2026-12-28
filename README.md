@@ -2,7 +2,7 @@
 
 GJR-GARCH–copula models for **Vietnam, Argentina, Croatia, Morocco and Oman**, 1,686 common trading sessions from January 2014 to March 2024. Group study; part of my [quant portfolio](https://github.com/lenguyenquocthang/quant-portfolio).
 
-**Pages:** [Landing](https://lenguyenquocthang.github.io/copula-frontier-markets-us/) · [Scroll presentation](https://lenguyenquocthang.github.io/copula-frontier-markets-us/presentation/) · [Research report](https://lenguyenquocthang.github.io/copula-frontier-markets-us/report/)
+**Pages:** [Landing](https://lenguyenquocthang.github.io/copula-frontier-markets-us/) · [Presentation](https://lenguyenquocthang.github.io/copula-frontier-markets-us/presentation/) · [Research report](https://lenguyenquocthang.github.io/copula-frontier-markets-us/report/)
 
 ## Method
 
@@ -30,7 +30,7 @@ Only days on which all six markets trade (Monday to Thursday); returns in local 
 
 | Path | Content |
 |---|---|
-| `presentation/` | Scroll presentation (VI/EN, light/dark) |
+| `presentation/` | Presentation (Vietnamese/English) |
 | `report/` | Research report (VI/EN) |
 | `data/` | How to obtain the data (files not included) |
 | `code/` | Python code, results (JSON), standardised residuals and figure |
