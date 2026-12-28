@@ -4,7 +4,7 @@
 
 **Data and method.** 1,686 common sessions of six indices, January 2014 – March 2024. AR–GJR-GARCH filters, 17 copula families on residual ranks, bootstrap intervals, tests of fit, symmetry and stability, and out-of-sample log scores.
 
-**Finding 1.** Argentina depends moderately on the S&P 500 (Kendall's τ = 0.25). Croatia (0.10), Vietnam (0.08), Morocco (0.06) and Oman (0.04) depend weakly.
+**Finding 1.** Argentina shows moderate dependence with the S&P 500 (Kendall's τ = 0.25); Croatia (0.10), Vietnam (0.08), Morocco (0.06) and Oman (0.04) show weak dependence.
 
 **Finding 2.** The Student-t copula fits all five markets. Joint falls into the lowest 5% are 3.8 to 5 times as frequent as under independence in Vietnam, Croatia and Argentina. A Gaussian copula predicts too few of them.
 

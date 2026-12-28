@@ -19,7 +19,7 @@ Each index is filtered with an AR–GJR-GARCH model chosen by AIC. Seventeen cop
 | Joint sharp falls (both series in their lowest 5%) | 7 to 21 sessions against 4.2 under independence; significant in all markets except MSM30 |
 | Tail asymmetry | Not established: the symmetry test gives p ≥ 0.12 in every market and period |
 | COVID-19 | Point estimates rise in four markets, but no change in τ is significant and one copula for all periods is not rejected (p ≥ 0.35) |
-| Time zones | The VN-Index depends more on the previous S&P 500 session (τ = 0.11) than on the same-day session (0.08) |
+| Time zones | The VN-Index is linked more closely to the previous S&P 500 session (τ = 0.11) than to the same-day session (0.08) |
 | Out of sample | Student-t improves on independence at 5% for the VN-Index, MERVAL and CROBEX, not for MASI and MSM30 |
 
 ## Limitations
@@ -33,13 +33,13 @@ Only days on which all six markets trade (Monday to Thursday); returns in local 
 | `presentation/` | Scroll presentation (VI/EN, light/dark) |
 | `report/` | Research report (VI/EN) |
 | `data/` | How to obtain the data (files not included) |
-| `reestimation/` | Python code, results (JSON), standardised residuals and figure |
+| `code/` | Python code, results (JSON), standardised residuals and figure |
 | `SUMMARY.md` | One-page summary |
 
 Save the data file in `data/` first (see `data/README.md`), then:
 
 ```bash
-cd reestimation && pip install -r requirements.txt
+cd code && pip install -r requirements.txt
 python run.py
 python make_figures.py
 ```
